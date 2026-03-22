@@ -57,10 +57,7 @@ Import account using private key from Hardhat
 ✨ Features
 💰 Donate ETH
 📜 View donation history
-🏆 Top donors leaderboard
-📊 Total donations counter
 🔐 Secure smart contract
-
 
 🎯 Future Enhancements
 Deploy to Ethereum Testnet
