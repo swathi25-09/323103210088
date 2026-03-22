@@ -1,4 +1,4 @@
-💰 Transparent Donation Tracker dApp
+﻿💰 Transparent Donation Tracker dApp
 
 A simple and transparent blockchain-based donation tracking system built using Solidity, Hardhat, and Ethers.js.
 
@@ -21,8 +21,8 @@ Hardhat (Development Environment)
 Ethers.js (Blockchain Interaction)
 HTML, CSS, JavaScript (Frontend)
 MetaMask (Wallet Integration)
-📂 Project Structure
 
+📂 Project Structure
 donation-dapp/
 ├── contracts/
 │ └── DonationTracker.sol
@@ -60,19 +60,17 @@ Import account using private key from Hardhat
 🏆 Top donors leaderboard
 📊 Total donations counter
 🔐 Secure smart contract
-📸 Screenshots
 
-(Add screenshots here before submitting)
 
 🎯 Future Enhancements
 Deploy to Ethereum Testnet
 Add user authentication
 Improve UI with animations
 Add charts and analytics
-👨‍💻 Author
 
-Your Name
+👨‍💻 Author
+JAVVADI SWATHI
 
 📜 License
-
 This project is for educational purposes.
+"# 323103210088" 
